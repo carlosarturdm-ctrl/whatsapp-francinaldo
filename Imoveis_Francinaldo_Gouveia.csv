@@ -1,0 +1,6 @@
+id,titulo,bairro,cidade,uf,tipo,metragem,dormitorios,suites,vagas,condominio,iptu,valor,aceita_fgts,status,descricao,diferenciais,fotos,link_tour,documentacao_ok
+Corretor: Francinaldo Gouveia – CRECI 5327,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+APT-001,Apto 2Q no Renascença,Renascença,São Luís,MA,apartamento,68,2,1,1,550.0,1900,420000,True,disponível,"Apartamento bem ventilado, próximo a supermercados e escolas.",Varanda gourmet|Área de lazer|Piscina,https://exemplo.com/foto1.jpg|https://exemplo.com/foto2.jpg,,True
+CAS-002,Casa 3Q no Cohafuma,Cohafuma,São Luís,MA,casa,120,3,1,2,,2100,650000,True,disponível,"Casa térrea, rua tranquila, documentação em dia.",Quintal|Garagem coberta|Cozinha planejada,https://exemplo.com/foto3.jpg,,True
+APT-003,Studio no Calhau,Calhau,São Luís,MA,apartamento,36,1,0,1,380.0,1300,299000,False,disponível,Studio compacto para primeira moradia ou investimento.,Próximo à praia|Portaria 24h|Academia,https://exemplo.com/foto4.jpg,,True
